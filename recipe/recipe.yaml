@@ -1,6 +1,6 @@
 context:
   name: "spox"
-  version: "0.19.0"
+  version: "0.19.1"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/spox-${{ version }}.tar.gz
-  sha256: 61a75986dbf5f8e4ef588a97229ca4abfdf30951f43dcafcfdfc07e7cde6b0e9
+  sha256: 2ac30db8859c54e01ebfdfe98fc7e785c0fe7a3bbdae8855f1411e37c68b8c58
 
 build:
   noarch: "python"
